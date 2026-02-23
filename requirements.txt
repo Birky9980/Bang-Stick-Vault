@@ -1,0 +1,5 @@
+Pillow>=9.0.0
+# Add pytest if you want to run unit tests
+pytest>=7.0.0
+# reportlab only needed if you re-enable PDF export
+# reportlab>=3.6.0
